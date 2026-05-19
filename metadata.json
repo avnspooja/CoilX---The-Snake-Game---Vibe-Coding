@@ -1,0 +1,6 @@
+{
+  "name": "CoilX",
+  "description": "A dark neon synthwave Snake game crossed with an AI generated music player. Play the retro snake game while vibing to continuous background music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
